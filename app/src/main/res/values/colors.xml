@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gt_ze_bg">#0F1520</color>
+    <color name="gt_ze_bg_card">#192135</color>
+    <color name="gt_ze_bg_card_alt">#1E2A40</color>
+    <color name="gt_ze_surface">#243049</color>
+    <color name="gt_ze_gold">#D4A843</color>
+    <color name="gt_ze_gold_light">#F0C866</color>
+    <color name="gt_ze_gold_dim">#8A6B22</color>
+    <color name="gt_ze_white">#EEF2FA</color>
+    <color name="gt_ze_white_dim">#8B97B4</color>
+    <color name="gt_ze_green">#3DD68C</color>
+    <color name="gt_ze_green_bg">#0D3324</color>
+    <color name="gt_ze_red">#F06565</color>
+    <color name="gt_ze_red_bg">#3B1212</color>
+    <color name="gt_ze_border">#2C3A56</color>
+    <color name="gt_ze_tab_inactive">#4A5878</color>
+</resources>

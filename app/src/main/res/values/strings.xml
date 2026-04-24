@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wealth Tracker</string>
+    <string name="gt_ze_tab_input">Input</string>
+    <string name="gt_ze_tab_analytics">Analytics</string>
+    <string name="gt_ze_tab_profile">Profile</string>
+</resources>

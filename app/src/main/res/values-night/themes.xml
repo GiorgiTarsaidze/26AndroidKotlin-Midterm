@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Shualeduri" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gt_ze_gold</item>
+        <item name="colorPrimaryVariant">@color/gt_ze_gold_dim</item>
+        <item name="colorOnPrimary">@color/gt_ze_bg</item>
+        <item name="colorSecondary">@color/gt_ze_gold_light</item>
+        <item name="colorOnSecondary">@color/gt_ze_bg</item>
+        <item name="colorSurface">@color/gt_ze_bg_card</item>
+        <item name="colorOnSurface">@color/gt_ze_white</item>
+        <item name="android:windowBackground">@color/gt_ze_bg</item>
+        <item name="android:statusBarColor">@color/gt_ze_bg</item>
+        <item name="android:navigationBarColor">@color/gt_ze_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
